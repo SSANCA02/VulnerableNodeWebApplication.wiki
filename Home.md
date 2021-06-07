@@ -13,7 +13,7 @@ This wiki contains all the vulnerabilities that can be found. In addition, you w
 * [A2-Broken Authentication](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A2-Broken-Authentication)
 * [A3-Sensitive Data Exposure](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A3-Sensitive-Data-Exposure)
 * [A5-Broken Access Control](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A5-Broken-Access-Control)
-* [A6-Security Misconfiguration](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/[A6-Security-Misconfiguration)
+* [A6-Security Misconfiguration](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A6-Security-Misconfiguration)
 * [A7-Cross-Site Scripting (XSS)](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A7-XSS)
 * [A9-Using Components with Known Vulnerabilities](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A9-Components-with-known-vulnerabilities)
 * [A10-Insufficient Logging & Monitoring](https://github.com/SSANCA02/VulnerableNodeWebApplication/wiki/A10-Insufficient-Logging-&-Monitoring)
