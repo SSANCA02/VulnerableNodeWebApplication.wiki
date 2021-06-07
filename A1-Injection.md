@@ -93,7 +93,7 @@ To fix this, use question mark in our database request code. Also sanitise the u
 Therefore to avoid this kind of dangerous attacks in NodeJS we can follow the following solutions:
 
 * Do not concatenate strings in the SQL request. 
-* Use prepared statements with question marks. The advantage of using the question mark is that it will match the data comparison only to a particular column. Even if the input is modified, the modified input value will be matched against only one column, which will not expose the data. 
+* Use prepared statements with question marks. The advantage of using question mark is that it will match the data comparison only to a particular column. Even if the input is modified, the modified input value will be matched against only one column, which will not expose the data. 
 * Sanitise the user input. If possible both on the client side and on the server side, as the received data cannot be considered reliable. 
 * Client-side data validation allows, for example, to warn the user that the email field he/she has just filled in does not contain a valid email address. It also warns if fields are missing or if invalid characters are being used. 
 * You should also validate the data on the server side, for example using validator-js, without ever trusting the data passed from the client, as an attacker can alter the network request.
