@@ -23,3 +23,29 @@ await axios.post("http://localhost:5000/user", {
 
 An attacker could see the traffic of such a request and repeat the request by changing the role to administrator. As a workaround, in this case, this assignment could be done on the server side. 
 
+
+***
+
+## HttpOnly flag
+
+To prevent XSS attacks via JavaScript, a method was devised to protect cookies from this type of theft: a flag that tells the web browser that the cookie can only be accessed via HTTP: the HttpOnly flag. The use of the HttpOnly flag when generating a cookie helps mitigate the risk of the client-side script accessing the protected cookie, if the browser supports it. In our case we do not have it enabled:
+
+```Javascript
+var sessionMiddleware = session({
+    secret: 'secret key',
+    resave: true,
+    saveUninitialized: true,
+    cookie: {secure: false, httpOnly: false }
+  });
+```
+
+To fix this, the value of this flag must be set to true in the middleware used:
+
+```Javascript
+var sessionMiddleware = session({
+    secret: 'secret key',
+    resave: true,
+    saveUninitialized: true,
+    cookie: {secure: false, httpOnly: true }
+  });
+```
