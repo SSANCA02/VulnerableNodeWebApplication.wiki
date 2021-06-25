@@ -25,6 +25,9 @@ Once published, all users who see that post can be attacked.
 
 <img src="https://imagizer.imageshack.com/img923/4851/2MShWT.png" height="450">
 
+Similarly, another XSS vulnerability has been added but of the mirrored type on the main page. On this page there is a search engine that has the v-html component enabled, and although it does not make much sense, it is interesting to see this component add different types of XSS vulnerabilities. The attack could be done by simulating our page and our HTML could be loaded with the attack data. Still, it is quite difficult, as this kind of attacks usually have a concatenation of the loading of the attack in the URL, but with the chosen programming languages this cannot happen. Likewise, it could even be possible, through social engineering, for the user to load the malicious payload himself, resulting in what would be a Self-XSS attack.
+
+
 This is all due to the v-html component, but even if we were to stop using it, VueJS has several libraries in which v-html is used, for example in the Vux library. This would cause an indirect use of this directive and could lead to an XSS attack.
 
 Therefore, always keep in mind that we must sanitise all user input, as we have done in other posts, either by checking manually or by using libraries such as validator-js.
