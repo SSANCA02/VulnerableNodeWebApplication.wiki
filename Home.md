@@ -4,7 +4,7 @@ VulnerableNodeWebApplication is a vulnerable web application you can use to lear
 
 It uses MySQL + NodeJS + ExpressJS + Axios + NuxtJS.
 
-This wiki contains all the vulnerabilities that can be found. In addition, you will find solutions to these security gaps and recommendations.
+This wiki contains all the 20 vulnerabilities that can be found. In addition, you will find solutions to these security gaps and recommendations.
 
 
 ## Solutions
